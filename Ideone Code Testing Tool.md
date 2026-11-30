@@ -110,7 +110,7 @@ Behind the scenes, Ideone runs your code in a sandboxed virtual environment on a
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=4C1D95)](https://share.google/rHil1KxmxxR7K4nGS)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=4C1D95)](https://share.google/TEWXG6nqMUWLX9fmv)
 
 </div>
 
@@ -126,7 +126,7 @@ Click below to reach the instructions portal:
 
 <br>
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=14532D)](https://share.google/rHil1KxmxxR7K4nGS)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=14532D)](https://share.google/TEWXG6nqMUWLX9fmv)
 
 <br>
 
@@ -166,7 +166,7 @@ Paste test input into the **stdin** box.
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-0EA5E9?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0C4A6E)](https://share.google/rHil1KxmxxR7K4nGS)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-0EA5E9?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0C4A6E)](https://share.google/TEWXG6nqMUWLX9fmv)
 
 </div>
 
@@ -402,7 +402,7 @@ Yes — via embed code.
 
 ### 🌟 Found This Guide Helpful?
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-F59E0B?style=for-the-badge&logo=codeforces&logoColor=black&labelColor=92400E)](https://share.google/rHil1KxmxxR7K4nGS)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-F59E0B?style=for-the-badge&logo=codeforces&logoColor=black&labelColor=92400E)](https://share.google/TEWXG6nqMUWLX9fmv)
 
 **⭐ Star this repository if it helped! ⭐**
 
